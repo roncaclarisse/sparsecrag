@@ -29,16 +29,36 @@ void sum_range() {
     (void)acc;
 }
 
+void balanced_sum() {
+    int left = 1 + 2 + 3;
+    int right = 4 + 2;
+    bool balanced = (left == right);
+    (void)balanced;
+}
+
+void reverse_text() {
+    std::string text = "signal";
+    std::string rev;
+    for (std::size_t i = text.size(); i > 0; --i) rev += text[i - 1];
+    (void)rev;
+}
+
 extern "C" int eager_crescent();
-extern "C" void frost_quartz();
-extern "C" void verdant_delta();
+extern "C" void frost_beacon();
+extern "C" void amber_meadow();
+extern "C" void lunar_bridge();
+extern "C" void verdant_harbor();
 
 int main() {
     digit_product();
     shift_right();
     triangular_number();
     sum_range();
-    frost_quartz();
-    verdant_delta();
+    balanced_sum();
+    reverse_text();
+    frost_beacon();
+    amber_meadow();
+    lunar_bridge();
+    verdant_harbor();
     return eager_crescent();
 }
